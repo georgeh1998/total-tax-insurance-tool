@@ -1,0 +1,6 @@
+config.toml
+*.toml
+*.json
+*.yaml
+*.yml
+__pycache__/
